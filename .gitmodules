@@ -1,0 +1,6 @@
+[submodule "assignment-1"]
+	path = assignment-1
+	url = https://github.com/Nghiaphan123/BrewLite-Assignment-1.git
+[submodule "assignment-2"]
+	path = assignment-2
+	url = https://github.com/Nghiaphan123/BrewLite-Assignment-2.git
