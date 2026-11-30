@@ -2,10 +2,10 @@
 
 BrewLite là ứng dụng đặt đồ uống tại quầy. Khách chọn món, kích cỡ và topping, đăng nhập để đặt đơn, thanh toán mô phỏng bằng ví hoặc thẻ, rồi xem mã đơn và lịch sử. Quản trị viên theo dõi tồn kho, quản lý khuyến mãi và cập nhật trạng thái phục vụ.
 
-| Submodule | Nhánh nguồn | Nội dung | Đường dẫn API |
-| --- | --- | --- | --- |
-| `assignment-1` | `main` cũ | Ứng dụng web và API, yêu cầu nghiệp vụ, kịch bản demo, bộ kiểm thử Postman. [Repo Assignment 1](https://github.com/Nghiaphan123/BrewLite-Assignment-1) | `/api` |
-| `assignment-2` | `Assignment-2` cũ | Một bản BrewLite có thể chạy độc lập, kèm đặc tả SRS, sơ đồ UML, tài liệu kiến trúc, quy trình CI/CD và kiểm thử trình duyệt bằng Playwright. [Repo Assignment 2](https://github.com/Nghiaphan123/BrewLite-Assignment-2) | `/api/v1` |
+| Submodule | Nhánh nguồn | Nội dung | Đường dẫn API | Triển khai |
+| --- | --- | --- | --- | --- |
+| `assignment-1` | `main` cũ | Ứng dụng web và API, yêu cầu nghiệp vụ, kịch bản demo, bộ kiểm thử Postman. [Repo Assignment 1](https://github.com/Nghiaphan123/BrewLite-Assignment-1) | `/api` | **Chỉ chạy local** (Docker Compose). Không có production. |
+| `assignment-2` | `Assignment-2` cũ | Một bản BrewLite có thể chạy độc lập, kèm đặc tả SRS, sơ đồ UML, tài liệu kiến trúc, quy trình CI/CD và kiểm thử trình duyệt bằng Playwright. [Repo Assignment 2](https://github.com/Nghiaphan123/BrewLite-Assignment-2) | `/api/v1` | **Production trên Render**: [web](https://brewlite-web-nzn9.onrender.com), [API health](https://brewlite-api-qana.onrender.com/api/v1/health). Tự deploy khi merge PR vào `main` và CI xanh. Chạy local được như AS1. |
 
 ## Quy tắc nghiệp vụ
 
